@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friend Notification</title>
+<style>
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 60px 15px;
+}
+.card {
+  max-width: 380px;
+  margin: auto;
+  padding: 30px;
+  background: #171717;
+  border: 1px solid #ff2448;
+  border-radius: 18px;
+}
+button {
+  background: #e91e43;
+  color: white;
+  border: 0;
+  padding: 14px 25px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>FRIEND NOTIFICATION</h1>
+  <p>Opening this page does not notify anyone automatically.</p>
+  <p>If you agree, pressing the button will send a visit notification to the page owner.</p>
+
+  <form action="https://formsubmit.co/leradmuskaj14@icloud.com"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="Someone opened your shared link!">
+
+    <input type="hidden" name="Visit time" id="visitTime">
+
+    <button type="submit">
+      I AGREE – SEND NOTIFICATION
+    </button>
+  </form>
+</div>
+
+<script>
+document.getElementById("visitTime").value =
+  new Date().toLocaleString();
+</script>
+
+</body>
+</html>
